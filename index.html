@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Таможенные тесты</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Таможенные тесты</h1>
+
+<div class="group-buttons">
+  <button onclick="startGroup('1-40')">1-40</button>
+  <button onclick="startGroup('41-80')">41-80</button>
+  <button onclick="startGroup('81-120')">81-120</button>
+  <button onclick="startGroup('121-160')">121-160</button>
+  <button onclick="startGroup('161-198')">161-198</button>
+</div>
+
+<div class="control-buttons">
+  <button onclick="restartCurrent()">Начать заново текущую партию</button>
+  <button onclick="restartFromFirst()">Начать заново с первой партии</button>
+  <button onclick="finishGroup()">Завершить партию</button>
+  <button onclick="nextGroup()">Следующая партия</button>
+</div>
+
+<div id="quiz"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
